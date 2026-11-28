@@ -1,0 +1,14 @@
+{
+  "name": "@learnitlessons-lab/contoso-greeting",
+  "version": "1.0.0",
+  "description": "Contoso greeting helper (lab package)",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/learnitlessons-lab/contoso-greeting.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "license": "MIT"
+}
